@@ -5,14 +5,14 @@ The goal of this lab is to use the Euler Method to determine how many Uranium at
 ## Background
 To better understand the work done in the lab, it's best to explain what an ordinary differential equation(ODE), Taylor series expansion, and Euler method are.
 An ODE is an equation where the derivative is with respect to a single variable.
-Taylor Series Expansion is 
-
-Form of the Euler  method 
+Taylor Series Expansion is an infinite number of terms expressed in terms of the function's derivative at a point.
+The general form of the Euler method is `$$ N(t + Δt) ≈ N(t) - \frac{N}{\tau} \Delta t $$`
 
 ## Overview
-In this lab, we attempt to use the Euler Method and ODEs to describe how the number of surviving nuclei of Uranium-235
+In this lab, we attempt to use the Euler Method and ODEs to describe how the number of surviving nuclei of Uranium-235. We first create two functions to create an initial array and another to calculate the amount of nuclei left after each half-life of the element.
 
-## Euler Method
+## Functions
+First, we create a function called Initialize that takes in four variables and returns an empty array of both time and the number of nuclei. The second function, Calculate, uses an equation to calculate the number of nuclei left after each half-life
 
 ```python
 import numpy as np
@@ -33,7 +33,7 @@ def calculate(t,n_nuclei,dt,tau):
 ```
 
 ## Plotting
-Below is the code for the graph representing the data
+Below is the code for the graph representing the data.
 ```python
 N0 = 100 
 tau = 1
@@ -54,6 +54,7 @@ plt.plot(tline,yline,'b-',markersize = 3)
 ```
 
 ## Affect of Time Steps on Accuracy
+When increasing the size of the time steps in our data(dt), the data gets less accurate, straying farther from the analytical solution with each increase.
 ```python
 N0 = 100 
 tau = 1
@@ -73,7 +74,6 @@ t,n_n = initialize(N0,tau,tmax,dt)
 t3,t33 = calculate(t,n_n,dt,tau)
 
 ```
-
 Below is the code for the plot of the data above.
 ```python
 plt.figure(figsize =(9,6))
@@ -93,4 +93,3 @@ plt.plot(tline,yline,'b-',markersize = 3,label='Analytical Solution')
 
 plt.legend()
 ```
-##
