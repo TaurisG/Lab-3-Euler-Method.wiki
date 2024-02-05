@@ -6,7 +6,10 @@ The goal of this lab is to use the Euler Method to determine how many Uranium at
 To better understand the work done in the lab, it's best to explain what an ordinary differential equation(ODE), Taylor series expansion, and Euler method are.
 An ODE is an equation where the derivative is with respect to a single variable.
 Taylor Series Expansion is an infinite number of terms expressed in terms of the function's derivative at a point.
-The general form of the Euler method is `$$ N(t + Δt) ≈ N(t) - \frac{N}{\tau} \Delta t $$`
+The general form of the Euler method is 
+```python
+$$ N(t + Δt) ≈ N(t) - \frac{N}{\tau} \Delta t $$
+```
 
 ## Overview
 In this lab, we attempt to use the Euler Method and ODEs to describe how the number of surviving nuclei of Uranium-235. We first create two functions to create an initial array and another to calculate the amount of nuclei left after each half-life of the element.
